@@ -149,7 +149,7 @@ C:\Development\android-sdk\tools
 ---
 ## PROJETOS
 
-### Criando um projeto ###
+### Criando um projeto
 
 Como base para a criação do primeiro projeto existe a [Documentação do Cordova](https://cordova.apache.org/docs/en/latest/guide/cli/index.html)
 
@@ -185,7 +185,7 @@ Segundo a documentação, **NÃO SE DEVE MEXER NESTE DIRETÓRIO**
 cordova platform add android --save
 ```
 
-### Rodando projeto ###
+### Rodando projeto
 
 Para criar um apk (build) e testar:
 
@@ -215,7 +215,7 @@ Irá abrir uma interface de criação de máquina virtual - Android Virtual Devi
 
 ![Janela do AVD](/home/usuario/Documentos/trocas/esse_semestre/PDM/avd.png)
 
-### Servindo localmente o App ###
+### Servindo localmente o App
 
 ```
 cordova serve
