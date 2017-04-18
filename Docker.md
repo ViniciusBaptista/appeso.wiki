@@ -43,7 +43,7 @@ Para baixá-la, usei o código:
 docker pull beevelop/cordova:latest
 ```
 
-> ***OBS: A IMAGEM FICOU COM 38 GIGAS ***
+> **OBS: A IMAGEM FICOU COM 38 GIGAS **
 
 ## Fazendo run da imgem ##
 
