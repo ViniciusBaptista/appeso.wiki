@@ -1,8 +1,16 @@
 # USANDO DOCKER COM CORDOVA
 
+## O QUE É DOCKER? ONDE POSSO APRENDER?
+
+Seguem links com dicas de onde aprender a mexer com Docker:
+- Tem o livro do Rafael Gomes, [Docker para desenvolvedores](https://leanpub.com/dockerparadesenvolvedores)
+- E o canal dele no [youtube](https://www.youtube.com/watch?v=0ZYQoWDe4uc)
+- Existe o canal [Linux Tips](https://www.youtube.com/watch?v=0cDj7citEjE&list=PLf-O3X2-mxDk1MnJsejJwqcrDC5kDtXEb)
+
 ## Primeiro é necessário instalar o docker
 
 > Segui as seguintes instruções do site [Docker](https://store.docker.com/search?offering=community&type=edition):
+> Para o Windows o DOcker apenas roda nas versões Microsoft Windows 10 Professional ou Enterprise 64-bit. Para todos os outros, baixar o [Docker ToolBox](https://www.docker.com/products/docker-toolbox)
 
 ### No Ubuntu (a versão testada 16.04):
 
@@ -20,7 +28,7 @@ sudo apt-get install docker-ce
 
 >OBS: Não existe versão para arquitetura 32 bits
 
-É necessário habiltar o hyper-v na sua máquina através do Setup da BIOS
+Para este tutorial usarei a versão Docker Toolbox. Seguindo este passo a passo da própria [documentação](https://docs.docker.com/toolbox/toolbox_install_windows/#step-1-check-your-version)
 
 ---
 ### Para todos:
