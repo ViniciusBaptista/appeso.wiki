@@ -3,7 +3,7 @@
 ## O QUE É DOCKER? ONDE POSSO APRENDER?
 
 Seguem links com dicas de onde aprender a mexer com Docker:
-- Tem o livro do Rafael Gomes, [Docker para desenvolvedores](https://leanpub.com/dockerparadesenvolvedores)
+- Tem o livro do Rafael Gomes, [Docker para desenvolvedores](https://github.com/gomex/docker-para-desenvolvedores)
 - E o canal dele no [youtube](https://www.youtube.com/watch?v=0ZYQoWDe4uc)
 - Existe o canal [Linux Tips](https://www.youtube.com/watch?v=0cDj7citEjE&list=PLf-O3X2-mxDk1MnJsejJwqcrDC5kDtXEb)
 
